@@ -1,0 +1,87 @@
+        .container {
+            background: #ffffff;
+            max-width: 900px;
+            padding: 25px 20px;
+            border-radius: 8px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+            margin: 20px auto;
+        }
+        
+        .top-links {
+            display: flex;
+            justify-content: flex-end;
+            gap: 10px;
+            margin-bottom: 15px;
+        }
+        
+        .top-links .btn {
+            padding: 6px 12px;
+            background-color: #2d89ef;
+            color: #fff;
+            text-decoration: none;
+            border-radius: 4px;
+            font-size: 13px;
+            transition: background 0.3s;
+        }
+        
+        .top-links .btn:hover {
+            background-color: #1b5fc9;
+        }
+        
+        .top-links .logout {
+            background-color: #e74c3c;
+        }
+        
+        .top-links .logout:hover {
+            background-color: #c0392b;
+        }
+        
+        .admin-info {
+            background: #f8f9fa;
+            padding: 15px;
+            border-radius: 5px;
+            margin-bottom: 20px;
+        }
+        
+        .admin-info p {
+            margin-bottom: 10px;
+            font-size: 14px;
+            color: #555;
+        }
+        
+        .management-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 15px;
+            margin-top: 25px;
+        }
+        
+        .management-card {
+            display: block;
+            padding: 20px;
+            background: #2d89ef;
+            color: white;
+            text-decoration: none;
+            border-radius: 8px;
+            text-align: center;
+            transition: transform 0.3s, background 0.3s;
+        }
+        
+        .management-card:hover {
+            background: #1b5fc9;
+            transform: translateY(-3px);
+        }
+        
+        .management-card h3 {
+            margin: 10px 0 5px 0;
+            font-size: 16px;
+        }
+        
+        .management-card p {
+            font-size: 12px;
+            opacity: 0.9;
+        }
+        
+        .icon {
+            font-size: 32px;
+        }
